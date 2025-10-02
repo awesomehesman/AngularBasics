@@ -1,0 +1,8 @@
+<h1>Crew managenent dashboard</h1>
+<p></p>
+<app-add-user [message]="parentToChild" [maxNoUsers]="maxNumOfUsers" (userAdded)="onAddedUser($event)" (messageToParent)="onVerifyUser($event)"></app-add-user>
+<h5>User details</h5>
+<p>Username: {{userName}}</p>
+<p>Firstname: {{firstName}}</p>
+<p>Lastname: {{lastName}}</p>
+ <h3>{{message}}</h3>
